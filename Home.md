@@ -1,5 +1,4 @@
-My project is a web application inspired by Tumblr and built using Javascript and React. By the end of Week 5, this app will, at a minimum, satisfy the following criteria with flous , bug-free navigation, seed data and sufficient CSS styling:
- New account creation, login, and 
+My project is a web application inspired by Tumblr and built using Javascript and React. By the end of Week 5, this app will, at a minimum, satisfy the following criteria with flous , bug-free navigation, seed data and sufficient CSS styling
 
 ## What are your Minimally Viable Products? 
 
