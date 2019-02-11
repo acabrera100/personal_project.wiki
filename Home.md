@@ -16,3 +16,5 @@ My project is a web application inspired by Tumblr and built using Javascript an
  * Display Recommended blogs 
  * Bonus: Be able to reblog 
 *  Bonus: Implement audio and video to posts
+
+View my progress as I complete this project --> [Tumbles Trello Board](https://trello.com/b/Q7dGfVtt/pun-name-about-tumblr)
