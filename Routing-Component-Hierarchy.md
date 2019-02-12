@@ -4,12 +4,13 @@ Home
 * Login Form 
 * Sign Up Form 
 
-Dashboard
+Dashboard (Users own page)
 * Navbar
 * postText
 *postImage
 * Followers 
-*likeAPost
+* displaySuggestedPost
+
 
 Post
 * postTextDisplay
