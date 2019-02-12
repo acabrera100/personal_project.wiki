@@ -34,8 +34,11 @@ When you make a post the post_type will determine what kind of post it will be a
 |post_id |Integer| Id of the post being tagged|
 | tag_id |Integer| Id of the tag being assigned to a post|
 
-## Table: Followers
+## Table: Following
 
 |Column Name| DataType| Details |
 |-|-|-|
-|user_id|Integer| users(id) is following users(id) is all I want for the followers table to say.|
+|id |Serial Primary Key||
+|follower_id|Integer| referencing Users(id) ON DELETE CASCADE|
+|folllowing_id|Integer| referencing Users(id) ON DELETE CASCADE|
+);
