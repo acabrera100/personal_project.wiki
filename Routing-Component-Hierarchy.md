@@ -8,24 +8,23 @@ Dashboard
 * Navbar
 * postText
 *postImage
-* Followers
+* Followers 
 *likeAPost
 
 Post
 * postTextDisplay
 * postText
-* postImage
-* postImageDisplay
+* postImage (based on url)
+* postImageDisplay (css on how to display the image)
 
-Explore
-* displayNewPosts(random from other blogs)
+SearchBar 
 * Navbar
+* displayTaggedPosts (once you choose a tag it will render posts with that tag)
+* RenderPostByTextFilterSearch (find posts made by other users based on they keyword(s) you enter in the search bar, different from displayTaggedPosts b/c searches post body)
+* SearchBarSuggestions (under search bar past things you have searched for recommendations to click) (Not an MVP)
+IF search bar is blank onSubmit then it will displayNewPosts 
+* displayNewPosts(choose random posts from users (limit 10) to render on the page)  
 
-Tags
-* displayTaggedPosts
-* postText
-*postImage
-* Navbar
 
 
 ## Routes 
@@ -35,7 +34,7 @@ Tags
 |‘/following’|Following|
 |‘/dashboard ’|Dashboard for the user|
 |‘/tagged’|Hash Tagged posts route?|
-|'/explore'|Seek out new blogs|
+|'/search'|Seek out new blogs, |
 
 
 
