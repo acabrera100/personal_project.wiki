@@ -54,5 +54,6 @@ This will a like an individual post. Referencing the user(id) and the post(id)
 This will a like an individual post. Referencing the user(id) and the post(id) 
 
 
-### Tagged Method
+### Search bar
 * /tagged – Get Posts with Tag (GET)
+*  
